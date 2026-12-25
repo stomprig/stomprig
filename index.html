@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StompRig: Support and Privacy Policy</title>
+<meta name="description" content="Support and privacy policy for StompRig, a MIDI controller app for UAFX pedals on iPhone, iPad and Mac.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%9B%EF%B8%8F%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #1d2433;
+    --muted: #5b6478;
+    --card: #f3f5f9;
+    --line: #dde2ec;
+    --accent: #2f6fe4;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121a29;
+      --text: #e8ecf5;
+      --muted: #a3adc2;
+      --card: #1b2538;
+      --line: #2b3850;
+      --accent: #6aa0ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+  main { max-width: 740px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { margin-bottom: 28px; }
+  h1 { font-size: 2rem; margin: 0 0 6px; line-height: 1.2; }
+  h2 { font-size: 1.5rem; margin: 48px 0 12px; line-height: 1.25; scroll-margin-top: 16px; }
+  h3 { font-size: 1.1rem; margin: 28px 0 6px; }
+  p, ul { margin: 0 0 14px; }
+  ul { padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); }
+  .tagline { color: var(--muted); margin: 0 0 18px; }
+  nav { display: flex; gap: 10px; flex-wrap: wrap; }
+  nav a {
+    text-decoration: none; padding: 8px 16px; border-radius: 999px;
+    background: var(--card); border: 1px solid var(--line); color: var(--text); font-weight: 600;
+  }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin: 0 0 14px; }
+  .muted { color: var(--muted); font-size: 0.92rem; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+<main>
+
+<header>
+  <h1>StompRig</h1>
+  <p class="tagline">A MIDI controller for UAFX pedals on iPhone, iPad and Mac.</p>
+  <nav>
+    <a href="#support">Support</a>
+    <a href="#privacy">Privacy Policy</a>
+  </nav>
+</header>
+
+<!-- ============================ SUPPORT ============================ -->
+<section>
+  <h2 id="support">Support</h2>
+
+  <div class="card">
+    <p><strong>Need help or found a problem?</strong><br>
+    Email <a href="mailto:stomprig-support@proton.me">stomprig-support@proton.me</a> and I will reply as soon as I can, usually within a few working days.</p>
+    <p class="muted">To help me find the problem quickly, please include your device (iPhone, iPad or Mac), its system version, the pedal model, and what you did just before it happened.</p>
+  </div>
+
+  <h3>How do I connect my pedals?</h3>
+  <p>Power each pedal with its own power supply, then connect it to your Apple device with a USB cable. To use several pedals at once, connect them through a powered USB hub. StompRig recognises each pedal by its name and shows a green dot above it when it is connected.</p>
+
+  <h3>I set the MIDI channel in StompRig but nothing happens</h3>
+  <p>The MIDI channel is stored inside each pedal, and it can only be changed with Universal Audio's official <a href="https://apps.apple.com/us/app/uafx-control/id1553495098">UAFX Control</a> app. Connect each pedal to that app by Bluetooth and set its <em>Program Change Channel</em> (1 to 16). Every pedal needs its own channel. Then choose the same channel for that pedal in StompRig, using the Ch button in the header.</p>
+
+  <h3>My pedal is not detected</h3>
+  <ul>
+    <li>Check the pedal is powered and the USB cable carries data (some cables only charge).</li>
+    <li>Try a different cable or USB port, or connect the pedal directly instead of through a hub.</li>
+    <li>Close UAFX Control if it is connected to the same pedal, then reconnect the USB cable.</li>
+    <li>If you use an older iPad or iPhone, check your USB adapter or hub works with other USB devices.</li>
+  </ul>
+
+  <h3>Why don't the knobs move when I recall a preset stored in the pedal?</h3>
+  <p>StompRig sends messages to the pedal but cannot read the pedal's settings back, so the screen keeps showing the last values you set. The pedal itself plays the recalled preset correctly. To keep sounds visible on screen, use <em>favorites</em>, which store knob positions in the app.</p>
+
+  <h3>How do I store a preset on the pedal?</h3>
+  <p>Press and hold the orange button on the pedal screen. In UAFX Control, the stored preset appears in the USER section. To recall it from StompRig, save it there under MIDI, Program Change, and give it a number from 0 to 127. It then appears in StompRig's Presets tab, where you can rename it to match.</p>
+
+  <h3>What is the difference between presets and favorites?</h3>
+  <ul>
+    <li><strong>Store</strong> puts the sound in the pedal's own memory (the orange button).</li>
+    <li><strong>Save</strong> keeps the sound as a favorite inside StompRig. Use the ⋯ button next to your favorites.</li>
+    <li><strong>Export and import</strong> move favorites, scenes and preset names between your devices as files.</li>
+  </ul>
+
+  <h3>I used the older UAudio MIDI Controller on my Mac. Can I bring my settings?</h3>
+  <p>Yes. Update the older app to its latest version and click <em>Export for StompRig</em>. Then, in StompRig, open the gear menu and choose <em>Import favorites, scenes and preset names</em>, or use the same button on the Welcome screen. MIDI channels are not carried over, so set them again once.</p>
+
+  <h3>Does StompRig work with Bluetooth?</h3>
+  <p>StompRig connects to pedals by USB. Bluetooth is not supported at the moment.</p>
+
+  <h3>Which pedals are supported?</h3>
+  <p>Dream '65, Ruby '63, Lion '68, Enigmatic '82, OX Stomp, Anti '59, Woodrow '55, Knuckles '92, Golden Reverberator, Starlight Echo Station, Astra Modulation Machine, Max Preamp and Dual Compressor, Galaxy '74 Tape Echo and Reverb, and Del-Verb Ambience Companion.</p>
+</section>
+
+<!-- ============================ PRIVACY ============================ -->
+<section>
+  <h2 id="privacy">Privacy Policy</h2>
+  <p class="muted">Last updated: 18 December 2026</p>
+
+  <p><strong>The short version:</strong> StompRig does not collect, store on any server, share or sell any personal information.</p>
+
+  <h3>What StompRig does not do</h3>
+  <ul>
+    <li>It does not collect personal data of any kind.</li>
+    <li>It has no accounts, sign-in, advertising, analytics or tracking.</li>
+    <li>It contains no third-party software that collects data.</li>
+    <li>It does not connect to the internet by itself. Links in the app, such as the one to UAFX Control, open in your browser or the App Store.</li>
+  </ul>
+
+  <h3>What stays on your device</h3>
+  <p>Your favorites, scenes, preset names, MIDI channel choices, pedal order and app settings are stored only on your device, so the app can remember them. They are never sent to me or to anyone else. Deleting the app deletes this information.</p>
+
+  <h3>Files you create</h3>
+  <p>When you export favorites, scenes or preset files, StompRig saves them to the location you choose, such as the Files app or iCloud Drive. Those files are under your control. If you choose a cloud service, that service's own privacy policy applies to the files you place there. When you import a file, StompRig only reads the file you select.</p>
+
+  <h3>Connected pedals</h3>
+  <p>StompRig sends standard MIDI messages to your pedals over USB so you can control them. This information stays between your device and your pedal.</p>
+
+  <h3>Children</h3>
+  <p>StompRig does not collect information from anyone, including children.</p>
+
+  <h3>Changes to this policy</h3>
+  <p>If this policy changes, the new version will be published on this page with an updated date.</p>
+
+  <h3>Contact</h3>
+  <p>Questions about this policy: <a href="mailto:stomprig-support@proton.me">stomprig-support@proton.me</a></p>
+</section>
+
+<footer>
+  <p class="muted">StompRig is an independent app and is not affiliated with or endorsed by Universal Audio.. Universal Audio and UAFX are trademarks of their respective owners.</p>
+</footer>
+
+</main>
+</body>
+</html>
